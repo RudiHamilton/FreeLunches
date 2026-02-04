@@ -1,0 +1,8 @@
+{
+  "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=MnyPmMZA6E2bWJcs8sP4Nf9Mbj2PTudLq7b8VqCLYDVURTRIRFhEVFpGVVE3UjZBVUxZMkMzSlZWVi4u",
+  "answers": [
+    { "q": "Full name", "type": "text", "value": "ENTER YOUR NAME" },
+    { "q": "Student email", "type": "text", "value": "ENTER STUDENT EMAIL" },
+    { "q": "Student ID", "type": "text", "value": "ENTER STUDENT NUMBER" }
+  ]
+}

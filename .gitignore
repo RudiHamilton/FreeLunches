@@ -1,0 +1,7 @@
+# Sensitive config / credentials
+answers.json
+emailScrapeLoginCreds.json
+#runtime generated files (auto generated)
+runs/
+#local enviroment
+.venv/
